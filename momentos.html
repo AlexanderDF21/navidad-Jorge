@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07162c">
+  <title>Un recuerdo especial · Navidad</title>
+  <link rel="stylesheet" href="styles.css">
+  <div class="lightbox" id="photoLightbox" hidden>
+  <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar vista previa">&times;</button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="">
+  <p class="lightbox-caption" id="lightboxCaption"></p>
+</div>
+  <script src="app.js"></script>
+</head>
+<body>
+  <audio id="bgMusic" src="assets/music/musica.mp3" autoplay loop preload="auto"></audio>
+  <div class="snow-layer" aria-hidden="true"></div>
+<header class="topbar">
+    <a class="brand" href="index.html" id="brandHome">
+      <span class="brand-icon">❄</span>
+      <span><b>UN RECUERDO ESPECIAL</b><small>Feliz Navidad 2026</small></span>
+    </a>
+</header>
+<main>
+<section class="page memories-page" id="memoriesPage">
+      <div class="memories-heading">
+        <div>
+          <p class="eyebrow">Recuerdos people</p>
+          <h2>Momentos de todo este tiempo <span>📸</span></h2>
+          <p>Una colección de historias, sonrisas y buenos recuerdos.</p>
+          <p>PD: Faltó fotito de tus amigos: Carlitos Figueroa, Marcial y Rocco</p>
+        </div>
+      </div>
+
+<section class="gallery-section">
+  <div class="section-title"><span>📷</span><h3>Galería de recuerdos</h3><i></i></div>
+
+  <!-- CARRUSEL DIRECTO EN HTML -->
+  <div class="carousel-wrapper" id="carouselWrapper">
+    <button class="carousel-btn prev" id="prevSlide" aria-label="Anterior">&#10094;</button>
+    <div class="carousel-track" id="carouselTrack">
+
+      <div class="carousel-slide">
+        <img src="assets/images/1.jpeg" alt="Momento espontáneo">
+        <div class="carousel-caption"></div>
+      </div>
+
+      <div class="carousel-slide">
+        <img src="assets/images/2.jpeg" alt="Momento espontáneo">
+        <div class="carousel-caption"></div>
+      </div>
+
+      <div class="carousel-slide">
+        <img src="assets/images/3.jpeg" alt="Momento espontáneo">
+        <div class="carousel-caption"></div>
+      </div>
+
+      <div class="carousel-slide">
+        <img src="assets/images/4.jpeg" alt="Momento espontáneo">
+        <div class="carousel-caption"></div>
+      </div>
+
+      <div class="carousel-slide">
+        <img src="assets/images/5.jpeg" alt="Momento espontáneo">
+        <div class="carousel-caption"></div>
+      </div>
+
+      <div class="carousel-slide">
+        <img src="assets/images/6.jpeg" alt="Momento espontáneo">
+        <div class="carousel-caption"></div>
+      </div>
+
+      <div class="carousel-slide">
+        <img src="assets/images/24.jpeg" alt="Momento espontáneo">
+        <div class="carousel-caption"></div>
+      </div>
+
+    </div>
+    <button class="carousel-btn next" id="nextSlide" aria-label="Siguiente">&#10095;</button>
+    <div class="carousel-dots" id="carouselDots"></div>
+  </div>
+
+  <!-- COLLAGE DIRECTO EN HTML -->
+  <div class="gallery-collage" id="photoGrid">
+
+    <div class="collage-item big tilt-left">
+      <img src="assets/images/7.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tilt-right">
+      <img src="assets/images/8.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tall tilt-soft">
+      <img src="assets/images/9.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tilt-left">
+      <img src="assets/images/10.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item wide tilt-right">
+      <img src="assets/images/12.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tilt-soft">
+      <img src="assets/images/13.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tall tilt-soft">
+      <img src="assets/images/14.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tilt-left">
+      <img src="assets/images/15.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item wide tilt-right">
+      <img src="assets/images/16.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tilt-soft">
+      <img src="assets/images/17.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item big tilt-left">
+      <img src="assets/images/18.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tilt-right">
+      <img src="assets/images/19.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tall tilt-soft">
+      <img src="assets/images/20.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tilt-left">
+      <img src="assets/images/21.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item wide tilt-right">
+      <img src="assets/images/22.jpeg" alt="" loading="lazy">
+    </div>
+
+    <div class="collage-item tilt-soft">
+      <img src="assets/images/23.jpeg" alt="" loading="lazy">
+    </div>
+
+  </div>
+</section>
+
+<section class="video-section">
+    <div class="section-title"><span>🎬</span><h3>El depredador!!!</h3><i></i></div>
+        <div class="video-grid" id="videoGrid">
+
+    <article class="video-card">
+      <video src="assets/video/video.mp4" controls preload="metadata" playsinline></video>
+    </article>
+
+   </div>
+</section>
+
+      <section class="greetings-section">
+  <div class="section-title"><span>💌</span><h3>FRASES DE JORGITO QUE NUNCA HABIA ESCUCHADO....</h3><i></i></div>
+  <div class="greeting-grid" id="greetingGrid">
+
+    <article class="greeting-card">
+      <p>Donde se come, no se caga</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>Voy a poner un arma ahí, a ver quién se dispara</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>La cabra siempre tira para el monte</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>La gallina que come huevo, aunque le corten el pico</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>Cuando estás en una encrucijada entre SÍ y NO, tu mejor respuesta es NO</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>El narco jamás consume su droga</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>Las mujeres huelen la debilidad</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>Los que se enferman viven de los que no se enferman</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>70% confianza y 30% desconfianza (en general)</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>La miel no está hecha para las moscas</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+    <article class="greeting-card">
+      <p>Nada es gratis en la vida</p>
+      <b>— Jorgito - 2026</b>
+    </article>
+
+  </div>
+</section>
+</main>
+      <footer class="memories-footer">
+        <span>❄ NAVIDAD 2026 ❄</span><span>LOS RECUERDOS NOS UNEN</span>
+      </footer>
+    </section>
+  </main>
